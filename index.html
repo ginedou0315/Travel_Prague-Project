@@ -1,203 +1,335 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Welcome to Prague – sights, restaurants and travel tips</title>
+    <meta
+      name="description"
+      content="A personal guide to Prague, the city of a hundred spires: what to see, my favourite restaurants and practical tips for your trip."
+    />
+    <meta name="theme-color" content="#272044" />
+    <link rel="canonical" href="https://travel-prague-website.netlify.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Welcome to Prague" />
+    <meta
+      property="og:description"
+      content="What to see, my favourite restaurants and practical tips for Prague."
+    />
+    <meta property="og:url" content="https://travel-prague-website.netlify.app/" />
+    <meta property="og:image" content="https://travel-prague-website.netlify.app/images/web/share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏰</text></svg>"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Only Poppins is used on the page -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Atma:wght@300;400;500;600;700&family=Dancing+Script:wght@400..700&family=Delius&family=Fleur+De+Leah&family=Great+Vibes&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Indie+Flower&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lexend:wght@100..900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Noto+Znamenny+Musical+Notation&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&family=Source+Code+Pro:ital,wght@1,300&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
       rel="stylesheet"
     />
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/src/style.css" />
-    <title>Welcome to Prague</title>
+    <link rel="stylesheet" href="src/style.css" />
   </head>
   <body>
-    <div class="container">
-      <header>
-        <h3>.TRAVEL.</h3>
-        <h1>Welcome to Prague</h1>
-        <h2>Capital city of Czech Republic</h2>
-        <a href="#more">Learn More</a>
-      </header>
-      <main>
-        <section class="grid grid-2-columns">
-          <div>
-            <img
-              src="./images/Prague_castle.jpeg"
-              alt="Prague Castle"
-              class="img-responsive"
-            />
-          </div>
-          <div>
-            <a name="more"></a>
-            <h2>Why Prague?</h2>
-            <h3>Prague, the City of a Hundred Spires</h3>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#top" class="brand">.TRAVEL. <span>Prague</span></a>
+      <ul>
+        <li><a href="#why">Why Prague</a></li>
+        <li><a href="#see">Things to do</a></li>
+        <li><a href="#eat">Restaurants</a></li>
+        <li><a href="#tips">Travel tips</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+      </ul>
+    </nav>
+
+    <header class="hero" id="top">
+      <p class="eyebrow">.TRAVEL.</p>
+      <h1>Welcome to Prague</h1>
+      <p class="subtitle">Capital city of the Czech Republic</p>
+      <a href="#why" class="hero-button">Learn more</a>
+    </header>
+
+    <main id="main">
+      <section id="why" class="split">
+        <img
+          src="images/web/prague-castle.jpg"
+          alt="Prague Castle and St. Vitus Cathedral lit up at dusk"
+          width="1200"
+          height="800"
+          class="rounded"
+        />
+        <div>
+          <h2 class="kicker">Why Prague?</h2>
+          <h3>Prague, the City of a Hundred Spires</h3>
+          <p>
+            Prague is the city with the largest number of towers in the world,
+            which is why it is called the city of a hundred spires. The first
+            person who actually counted the towers was Bernard Bolzano in the
+            19th century. He counted 103. Today, there are 132 in Prague’s Old
+            Town alone. No one knows the exact number of spires and towers in the
+            whole of Prague, but it is estimated at more than two thousand.
+          </p>
+          <p>
+            Prague Castle is listed in the Guinness Book of World Records. It is
+            the largest still inhabited castle compound in the world, covering an
+            area of 7.20 hectares.
+          </p>
+        </div>
+      </section>
+
+      <section id="see" class="tinted">
+        <h2 class="kicker text-center">Things to do</h2>
+        <h3 class="text-center">Six places I always recommend</h3>
+        <ol class="sights">
+          <li>
+            <span class="sight-icon" aria-hidden="true">🌉</span>
+            <h4>Charles Bridge</h4>
             <p>
-              Prague is the city with the largest number of towers in the world,
-              which is why it is called the city of a hundred spires. The first
-              person who actually counted the towers was Bernard Bolzano in the
-              19th century. He counted 103. Today, there are 132 in Prague’s Old
-              Town alone. No one knows the exact number of spires and towers in
-              the whole of Prague, but it is estimated at more than two
-              thousand.
+              Built from 1357 and lined with 30 Baroque statues. Walk it at
+              sunrise, before the crowds arrive.
             </p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Charles+Bridge+Prague" target="_blank" rel="noopener">Show on map</a>
+          </li>
+          <li>
+            <span class="sight-icon" aria-hidden="true">🏰</span>
+            <h4>Prague Castle</h4>
             <p>
-              Prague Castle is listed in the Guinness Book of World Records. It
-              is the largest still inhabited castle compound in the world,
-              covering an area of 7.20 hectares.
+              St. Vitus Cathedral, the Old Royal Palace and Golden Lane in one
+              place. The guard changes at the main gate every hour during the day.
             </p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Prague+Castle" target="_blank" rel="noopener">Show on map</a>
+          </li>
+          <li>
+            <span class="sight-icon" aria-hidden="true">🕰️</span>
+            <h4>Old Town Square</h4>
+            <p>
+              The Astronomical Clock has been running since 1410. Its apostles
+              appear every hour on the hour.
+            </p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Old+Town+Square+Prague" target="_blank" rel="noopener">Show on map</a>
+          </li>
+          <li>
+            <span class="sight-icon" aria-hidden="true">🗼</span>
+            <h4>Petřín Hill</h4>
+            <p>
+              Ride the funicular up and climb the lookout tower, built in 1891 and
+              inspired by the Eiffel Tower.
+            </p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Petrin+Lookout+Tower+Prague" target="_blank" rel="noopener">Show on map</a>
+          </li>
+          <li>
+            <span class="sight-icon" aria-hidden="true">🌳</span>
+            <h4>Vyšehrad</h4>
+            <p>
+              A quieter fortress high above the Vltava, with wide views and the
+              cemetery where composer Antonín Dvořák is buried.
+            </p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Vysehrad+Prague" target="_blank" rel="noopener">Show on map</a>
+          </li>
+          <li>
+            <span class="sight-icon" aria-hidden="true">🍺</span>
+            <h4>Letná Park</h4>
+            <p>
+              The beer garden in Letná Park has one of the best views of the
+              bridges over the Vltava, especially at sunset.
+            </p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Letna+Beer+Garden+Prague" target="_blank" rel="noopener">Show on map</a>
+          </li>
+        </ol>
+      </section>
+
+      <section id="eat">
+        <h2 class="kicker text-center">Restaurants</h2>
+        <h3 class="text-center">My favourite restaurants in Prague</h3>
+        <div class="cards">
+          <article class="card">
+            <div class="card-media">
+              <img
+                src="images/web/restaurant-mlynec.jpg"
+                alt="Dining room of Restaurant Mlýnec with windows onto the river"
+                width="700"
+                height="525"
+                loading="lazy"
+              />
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3900.0704620591846!2d14.413601000000003!3d50.085420899999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470b94e593aac2ab%3A0xce5781b01698a2d6!2sRestaurant%20Ml%C3%BDnec!5e1!3m2!1sen!2sch!4v1744716390626!5m2!1sen!2sch"
+                title="Map: Restaurant Mlýnec"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+            <div class="card-body">
+              <h4>Restaurant Mlýnec</h4>
+              <p>
+                A lovely restaurant overlooking Charles Bridge. The Vltava flows
+                under your feet while you dine in an interior inspired by the
+                moving surface of the water. Add exceptional food, attention to
+                every detail and truly professional service, and your visit
+                becomes a special experience you will want to relive.
+              </p>
+              <h5>Address</h5>
+              <p>Novotného lávka 9, Prague 1</p>
+              <h5>What I like about it</h5>
+              <p>
+                It has one of the most romantic views of Charles Bridge and the
+                Vltava River, and its Czech delicacies will delight your palate.
+              </p>
+            </div>
+            <div class="card-footer">
+              <a href="https://maps.app.goo.gl/C1nLDnyJwR8gkS7D9" target="_blank" rel="noopener" class="btn">Open in Google Maps</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img
+                src="images/web/klasterni-senk.jpg"
+                alt="Břevnov Monastery and its grounds seen from above"
+                width="700"
+                height="489"
+                loading="lazy"
+              />
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1950.0911462919528!2d14.356618!3d50.0840465!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470b9570b47f4b49%3A0x5a82fae25c880b3f!2zS2zDocWhdGVybsOtIMWhZW5r!5e1!3m2!1sen!2sch!4v1744716853239!5m2!1sen!2sch"
+                title="Map: Klášterní šenk"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+            <div class="card-body">
+              <h4>Klášterní šenk</h4>
+              <p>
+                Klášterní šenk is in the grounds of Břevnov Monastery and serves
+                Czech specialities. The stylish dining room, with an open
+                fireplace and period decoration, pairs perfectly with Benedict
+                beers from the monastery’s own St. Adalbert brewery. The monastery
+                is the site of the first written mention of beer brewing in the
+                Czech Republic.
+              </p>
+              <h5>Address</h5>
+              <p>Markétská 1, 169 00 Prague 6 – Břevnov</p>
+              <h5>What I like about it</h5>
+              <p>
+                The monastery grounds are picturesque, and it serves the best
+                roast duck I have ever had. Try it with their famous dumplings
+                or sauerkraut.
+              </p>
+            </div>
+            <div class="card-footer">
+              <a href="https://maps.app.goo.gl/Asfz8XXEYsoKVQ3P6" target="_blank" rel="noopener" class="btn">Open in Google Maps</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img
+                src="images/web/lokal-dlouhaaa.jpg"
+                alt="The long vaulted beer hall of Lokál Dlouhááá"
+                width="700"
+                height="525"
+                loading="lazy"
+              />
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7799.28291844229!2d14.4162302!3d50.0906931!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470b94c1fb7e6819%3A0x2ddafe533906ce2!2zTG9rw6FsIERsb3Vow6HDocOh!5e1!3m2!1sen!2sch!4v1744716914567!5m2!1sen!2sch"
+                title="Map: Lokál Dlouhááá"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+            <div class="card-body">
+              <h4>Lokál Dlouhááá</h4>
+              <p>
+                Lokál pubs are built around the dream of a pub where guests feel
+                at home. This was the first Lokál and, literally, the longest: it
+                measures 69.78 metres, pours beer from 12 tanks and welcomes up
+                to 1,300 guests a day. Thanks to its busy address in the city
+                centre, it is always full and lively.
+              </p>
+              <h5>Address</h5>
+              <p>Dlouhá 33, Prague 1</p>
+              <h5>What I like about it</h5>
+              <p>
+                If you love beer, this place is a must. It is almost always full
+                of people relaxing after a hard day’s work, and they serve Czech
+                dishes too.
+              </p>
+            </div>
+            <div class="card-footer">
+              <a href="https://maps.app.goo.gl/UUqrAXPybSQh79sw9" target="_blank" rel="noopener" class="btn">Open in Google Maps</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="tips" class="tinted">
+        <h2 class="kicker text-center">Travel tips</h2>
+        <h3 class="text-center">Good to know before you go</h3>
+        <dl class="tips">
+          <div>
+            <dt>💳 Money</dt>
+            <dd>
+              The currency is the Czech koruna (CZK). Cards are accepted almost
+              everywhere. If a card machine or cash machine offers to charge you
+              in your own currency, choose CZK: it is usually cheaper.
+            </dd>
           </div>
-        </section>
-        <section class="secondary">
-          <h2 class="text-center">Restaurants</h2>
-          <h3 class="text-center">My favorite restos in Prague</h3>
-          <div class="grid grid-3-columns">
-            <div class="card">
-              <div class="card-header grid grid-2-columns">
-                <img
-                  src="./images/Restaurant_Mlynec.jpg"
-                  alt=""
-                  class="img-responsive"
-                />
-                <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3900.0704620591846!2d14.413601000000003!3d50.085420899999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470b94e593aac2ab%3A0xce5781b01698a2d6!2sRestaurant%20Ml%C3%BDnec!5e1!3m2!1sen!2sch!4v1744716390626!5m2!1sen!2sch"
-                  class="embed"
-                  style="border: 0"
-                  allowfullscreen=""
-                  loading="lazy"
-                  referrerpolicy="no-referrer-when-downgrade"
-                ></iframe>
-              </div>
-              <div class="card-body">
-                <h4>Restaurant Mlýnec</h4>
-                <p>
-                  A lovely restaurant overlooking the Charles Bridge, the Vltava
-                  river flows under your feet, and you dine in a newly designed
-                  interior inspired by the dynamic surface of the water. Add to
-                  that the exceptional food, with an emphasis on getting every
-                  detail just right, and a thoroughly professional approach, and
-                  your visit will be a truly special experience which you will
-                  want to relive.
-                </p>
-                <h5>Address:</h5>
-                <p>Novotného lávka 9</p>
-                <h5>What I like about it</h5>
-                <p>
-                  This restaurant has one of the best romantic view of the
-                  Charles Bridge along the Vltava River. They serve Czech
-                  delicacies that will delight your palate.
-                </p>
-              </div>
-              <div class="card-footer">
-                <a
-                  href="https://maps.app.goo.gl/C1nLDnyJwR8gkS7D9"
-                  target="_blank"
-                  class="btn"
-                >
-                  Learn More</a
-                >
-              </div>
-            </div>
-            <div class="card">
-              <div class="card-header grid grid-2-columns">
-                <img
-                  src="./images/Klášterní šenk.jpg"
-                  alt=""
-                  class="img-responsive"
-                />
-                <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1950.0911462919528!2d14.356618!3d50.0840465!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470b9570b47f4b49%3A0x5a82fae25c880b3f!2zS2zDocWhdGVybsOtIMWhZW5r!5e1!3m2!1sen!2sch!4v1744716853239!5m2!1sen!2sch"
-                  class="embed"
-                  style="border: 0"
-                  allowfullscreen=""
-                  loading="lazy"
-                  referrerpolicy="no-referrer-when-downgrade"
-                ></iframe>
-              </div>
-              <div class="card-body">
-                <h4>Klášterní šenk</h4>
-                <p>
-                  The Klášterní šenk restaurant is situated in Břevnov Monastery
-                  grounds, where you can enjoy Czech cuisine specialties. The
-                  atmosphere of the stylish restaurant with an open fireplace
-                  and period decoration is enhanced by the Benedict beers from
-                  the local St. Adalbert monastery brewery. The monastery is the
-                  site of the first written mention of brewing beer in the CZ.
-                </p>
-                <h5>Address:</h5>
-                <p>Markétská 1, 169 00, Břevnov</p>
-                <h5>What I like about it</h5>
-                <p>
-                  This restaurant is located in a picturesque grounds of
-                  Monastery and has the best Roast Duck I have tried. You may
-                  pair it with their famous Dumplings or Sauer Kraut.
-                </p>
-              </div>
-              <div class="card-footer">
-                <a
-                  href="https://maps.app.goo.gl/Asfz8XXEYsoKVQ3P6"
-                  target="_blank"
-                  class="btn"
-                >
-                  Learn More</a
-                >
-              </div>
-            </div>
-            <div class="card">
-              <div class="card-header grid grid-2-columns">
-                <img
-                  src="./images/Lokal Dhouhaaa.jpg"
-                  alt=""
-                  class="img-responsive"
-                />
-                <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7799.28291844229!2d14.4162302!3d50.0906931!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470b94c1fb7e6819%3A0x2ddafe533906ce2!2zTG9rw6FsIERsb3Vow6HDocOh!5e1!3m2!1sen!2sch!4v1744716914567!5m2!1sen!2sch"
-                  class="embed"
-                  style="border: 0"
-                  allowfullscreen=""
-                  loading="lazy"
-                  referrerpolicy="no-referrer-when-downgrade"
-                ></iframe>
-              </div>
-              <div class="card-body">
-                <h4>Lokál Dlouhááá</h4>
-                <p>
-                  Lokáls are the embodiment of a dream of a pub, where the
-                  guests can make themselves at home. Historically the first and
-                  literally the longest Lokál - it measures 69,78 meters on
-                  which we serve beer from 12 tanks and where up to 1300 guests
-                  visit on a daily basis. Thanks to its busy address in Prague’s
-                  city center it is always full and lively, just the way we like
-                  it.
-                </p>
-                <h5>Address:</h5>
-                <p>Dlouha 33</p>
-                <h5>What I like about it</h5>
-                <p>
-                  IF you love beer, then this place is a must visit. The
-                  restaurant is alway almost full of people hanging out after a
-                  hard days work. They also serve Czech dishes.
-                </p>
-              </div>
-              <div class="card-footer">
-                <a
-                  href="https://maps.app.goo.gl/UUqrAXPybSQh79sw9"
-                  target="_blank"
-                  class="btn"
-                >
-                  Learn More</a
-                >
-              </div>
-            </div>
+          <div>
+            <dt>🚋 Getting around</dt>
+            <dd>
+              Metro, trams and buses share one ticket. Buy it before you board,
+              at a machine or in the PID Lítačka app, and stamp paper tickets in
+              the yellow machine.
+            </dd>
           </div>
-        </section>
-        <section>
-          <h2 class="text-center">Gallery</h2>
-          <h3 class="text-center">Photos from Prague</h3>
-          <div class="instagram-embeds">
-            <div class="grid grid-3-columns">
-              <blockquote
+          <div>
+            <dt>✈️ From the airport</dt>
+            <dd>
+              Take bus 119 to Nádraží Veleslavín for metro line A, or the
+              Airport Express (AE) bus to the main railway station.
+            </dd>
+          </div>
+          <div>
+            <dt>🍽️ Tipping</dt>
+            <dd>
+              In restaurants, round up or leave about 10% when you are happy with
+              the service.
+            </dd>
+          </div>
+          <div>
+            <dt>🌷 When to visit</dt>
+            <dd>
+              Spring and early autumn are mild and less crowded. The Christmas
+              markets open around the start of Advent.
+            </dd>
+          </div>
+          <div>
+            <dt>👟 Comfortable shoes</dt>
+            <dd>
+              The old town is all cobblestones and hills, and the best views are
+              at the top of a climb.
+            </dd>
+          </div>
+        </dl>
+        <p class="note text-center">
+          Times and routes can change, so check the official websites before you
+          travel.
+        </p>
+      </section>
+
+      <section id="gallery">
+        <h2 class="kicker text-center">Gallery</h2>
+        <h3 class="text-center">Photos from Prague</h3>
+        <div class="instagram-embeds">
+          <blockquote
                 class="instagram-media"
                 data-instgrm-permalink="https://www.instagram.com/p/Cpm8zuqITFT/?utm_source=ig_embed&amp;utm_campaign=loading"
                 data-instgrm-version="14"
@@ -479,9 +611,7 @@
                   </p>
                 </div>
               </blockquote>
-              <script async src="//www.instagram.com/embed.js"></script>
-
-              <blockquote
+<blockquote
                 class="instagram-media"
                 data-instgrm-permalink="https://www.instagram.com/p/DHGgo2eq4HL/?utm_source=ig_embed&amp;utm_campaign=loading"
                 data-instgrm-version="14"
@@ -762,9 +892,7 @@
                   </p>
                 </div>
               </blockquote>
-              <script async src="//www.instagram.com/embed.js"></script>
-
-              <blockquote
+<blockquote
                 class="instagram-media"
                 data-instgrm-permalink="https://www.instagram.com/p/C-tmPoVocLM/?utm_source=ig_embed&amp;utm_campaign=loading"
                 data-instgrm-version="14"
@@ -1045,64 +1173,46 @@
                   </p>
                 </div>
               </blockquote>
-              <script async src="//www.instagram.com/embed.js"></script>
-            </div>
-          </div>
-        </section>
-      </main>
-      <footer>
-        <section class="grid grid-3-columns-with-first-narrow">
-          <div>
-            <h3>More about Prague</h3>
-            <ul>
-              <li>
-                <a href="https://www.prg.aero/en#/" target="_blank"
-                  >Prague Airport Website</a
-                >
-              </li>
-              <li>
-                <a href="https://www.introducingprague.com/map/" target="_blank"
-                  >Map of Prague</a
-                >
-              </li>
-              <li>
-                <a
-                  href="https://www.metroprague.com/prague-public-transport-map/"
-                  target="_blank"
-                  >Public transport map</a
-                >
-              </li>
-            </ul>
-          </div>
-          <div>
-            <h3>About Me</h3>
-            <p>
-              Hello! My name is Ginelle Doubek. I considered Prague as one of my
-              second home since my husband is originally from Czech Republic.
-              Prague is one of my favourite city in Europe. I created this page
-              as part of my Shecodes Responsive to develop my skills.
-            </p>
-          </div>
-          <div>
-            <h3>About this website</h3>
-            <p>
-              I created this website as part of my Shecodes Responsive project.
-              It is open-sourced in
-              <a
-                href="https://github.com/ginedou0315/Travel_Prague-Project"
-                target="_blank"
-                >Github</a
-              >
-              and hosted in
-              <a
-                href="https://travel-prague-website.netlify.app/"
-                target="_blank"
-                >Netlify</a
-              >.
-            </p>
-          </div>
-        </section>
-      </footer>
-    </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <h3>More about Prague</h3>
+          <ul>
+            <li><a href="https://www.prg.aero/en" target="_blank" rel="noopener">Prague Airport</a></li>
+            <li><a href="https://www.introducingprague.com/map/" target="_blank" rel="noopener">Map of Prague</a></li>
+            <li><a href="https://www.metroprague.com/prague-public-transport-map/" target="_blank" rel="noopener">Public transport map</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>About me</h3>
+          <p>
+            Hello! My name is Ginelle Doubek. Prague feels like a second home to
+            me, since my husband is originally from the Czech Republic. It is one
+            of my favourite cities in Europe.
+          </p>
+          <p>
+            See more of my work at
+            <a href="https://ginelledoubek.com" target="_blank" rel="noopener">ginelledoubek.com</a>.
+          </p>
+        </div>
+        <div>
+          <h3>About this website</h3>
+          <p>
+            I created this website as part of my SheCodes Responsive course. It
+            is open source on
+            <a href="https://github.com/ginedou0315/Travel_Prague-Project" target="_blank" rel="noopener">GitHub</a>
+            and hosted on
+            <a href="https://travel-prague-website.netlify.app/" target="_blank" rel="noopener">Netlify</a>.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Instagram's script turns the three posts into embeds; loaded once, at the end -->
+    <script async src="https://www.instagram.com/embed.js"></script>
   </body>
 </html>
