@@ -1,207 +1,476 @@
-.container {
-  max-width: 1400px;
-  margin: 0 auto;
-}
-body {
-  font-family: "Poppins";
-  background: #272044;
+/* Prague travel page. Colours: night purple #272044 and violet #462cb3 */
+:root {
+  --night: #272044;
+  --violet: #462cb3;
+  --kicker: #5b4fa0;
+  --text: #4a4466;
+  --tint: #f6f4fb;
+  --nav-height: 56px;
 }
 
-header {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
-    url(../images/Charles\ Bridge.jpg);
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Section links land below the sticky menu */
+  scroll-padding-top: calc(var(--nav-height) + 8px);
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", system-ui, sans-serif;
+  color: var(--text);
+  background: #fff;
+  line-height: 1.6;
+}
+
+img,
+iframe {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: var(--violet);
+}
+
+:focus-visible {
+  outline: 3px solid #f5b83d;
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -60px;
+  z-index: 100;
+  padding: 10px 16px;
+  background: #fff;
+  color: var(--night);
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+/* ---------- Sticky menu ---------- */
+
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  min-height: var(--nav-height);
+  padding: 0 clamp(16px, 4vw, 48px);
+  background: rgba(39, 32, 68, 0.96);
+  backdrop-filter: blur(8px);
+}
+
+.site-nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.brand {
+  flex: none;
+  font-weight: 700;
+  letter-spacing: 3px;
+  font-size: 14px;
+}
+
+.brand span {
+  letter-spacing: 0;
+  font-weight: 400;
+  opacity: 0.8;
+}
+
+.site-nav ul {
+  display: flex;
+  gap: 4px;
+  margin: 0 0 0 auto;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.site-nav li a {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+  white-space: nowrap;
+  opacity: 0.85;
+}
+
+.site-nav li a:hover {
+  opacity: 1;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: min(88vh, 760px);
+  padding: 80px 20px;
+  text-align: center;
+  color: #fff;
+  background-image: linear-gradient(rgba(20, 16, 40, 0.45), rgba(20, 16, 40, 0.65)),
+    url("../images/web/charles-bridge.jpg");
   background-position: center;
   background-size: cover;
-  background-repeat: no-repeat;
-  text-align: center;
-  color: white;
-  padding: 200px 0;
 }
 
-header h1 {
-  font-style: normal;
+.eyebrow {
+  margin: 0;
   font-weight: 700;
-  font-size: 96px;
-  line-height: 1;
+  font-size: clamp(14px, 2vw, 22px);
+  letter-spacing: 6px;
 }
 
-header h2 {
-  font-weight: 400;
-  font-size: 40px;
-  line-height: 1.5;
-  margin: 0 auto;
+.hero h1 {
+  margin: 12px 0;
+  font-size: clamp(44px, 9vw, 96px);
+  line-height: 1.05;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.35);
 }
-header h3 {
-  font-weight: 900;
-  font-size: 24px;
-  line-height: 1.5;
-  letter-spacing: 5px;
-  margin: 0 auto;
+
+.subtitle {
+  margin: 0;
+  font-size: clamp(18px, 3vw, 34px);
 }
-header a {
-  font-weight: 700;
-  font-size: 14px;
-  line-height: 1.5;
-  text-align: center;
-  color: #272044;
-  padding: 16px 32px;
-  display: inline-block;
-  letter-spacing: 3px;
-  text-decoration: none;
-  text-transform: uppercase;
-  background: white;
+
+.hero-button {
   margin-top: 32px;
-}
-main {
-  background-color: white;
-}
-.card {
-  background: white;
-  margin: 30px 0;
-}
-.card-body {
-  padding: 30px;
-}
-.card-header.grid {
-  grid-gap: 0;
-}
-.btn {
-  display: block;
-  color: white;
+  padding: 16px 32px;
+  background: #fff;
+  color: var(--night);
   font-weight: 700;
   font-size: 14px;
-  line-height: 21px;
-  text-align: center;
   letter-spacing: 3px;
   text-transform: uppercase;
-  padding: 16px;
-  background-color: #462cb3;
   text-decoration: none;
-}
-.card-footer {
-  padding: 30px 30px;
-}
-.grid {
-  display: grid;
-  grid-gap: 64px;
-}
-.grid-2-columns {
-  grid-template-columns: 1fr 1fr;
-}
-.grid-3-columns {
-  grid-template-columns: 1fr 1fr 1fr;
-}
-.img-responsive {
-  width: 100%;
-  height: 100%;
-  display: block;
-}
-.embed {
-  width: 100%;
-  aspect-ratio: 1/1;
-}
-.instagram-embeds {
-  margin: 30px 0;
-}
-main h2 {
-  font-weight: 700;
-  font-size: 16px;
-  line-height: 1.5;
-  margin: 0;
-  letter-spacing: 5px;
-  color: #272044;
-  opacity: 0.3;
-  text-transform: uppercase;
-}
-main h3 {
-  font-weight: 700;
-  font-size: 40px;
-  line-height: 1.5;
-  color: #272044;
-  margin: 0;
-}
-main h4 {
-  font-weight: 700;
-  font-size: 24px;
-  line-height: 1;
-  color: #272044;
-  margin: 0;
-}
-main h5 {
-  font-weight: 700;
-  font-size: 13px;
-  margin: 0;
-  line-height: 1;
-  color: #272044;
-}
-main p {
-  font-style: normal;
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 1.5;
-  color: #272044;
-  opacity: 0.7;
-}
-footer {
-  color: white;
-  background-image: linear-gradient(
-      rgba(39, 32, 68, 0.9),
-      rgba(39, 32, 68, 0.9)
-    ),
-    url(../images/Prague\ Spires\ View.jpg);
-  background-repeat: no-repeat;
-  background-size: cover;
+  transition: transform 0.2s;
 }
 
-footer h3 {
-  font-weight: 700;
-  font-size: 20px;
-  line-height: 30px;
+.hero-button:hover {
+  transform: translateY(-2px);
 }
-footer a {
-  color: white;
-  opacity: 0.7;
-}
-footer ul {
-  padding: 0;
-}
-footer li {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.grid-3-columns-with-first-narrow {
-  grid-template-columns: 1fr 2fr 2fr;
-}
+
+/* ---------- Sections ---------- */
 
 section {
-  max-width: 100%;
+  max-width: 1240px;
   margin: 0 auto;
-  padding: 100px;
+  padding: clamp(56px, 8vw, 100px) clamp(16px, 5vw, 64px);
 }
-section.secondary {
-  background: #f8f8f8;
+
+section.tinted {
+  max-width: none;
+  background: var(--tint);
 }
+
+section.tinted > * {
+  max-width: 1112px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .text-center {
   text-align: center;
 }
-footer p {
-  font-weight: 400;
-  font-size: 16px;
-  opacity: 0.7;
-  line-height: 24px;
+
+.kicker {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: var(--kicker);
 }
-@media (max-width: 800px) {
-  header {
-    padding: 60px 0;
+
+main h3 {
+  margin: 4px 0 32px;
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.25;
+  color: var(--night);
+}
+
+main h4 {
+  margin: 0 0 8px;
+  font-size: 22px;
+  line-height: 1.25;
+  color: var(--night);
+}
+
+main h5 {
+  margin: 16px 0 0;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--night);
+}
+
+main p {
+  margin: 0 0 16px;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(32px, 5vw, 64px);
+  align-items: center;
+}
+
+.rounded {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px -24px rgba(39, 32, 68, 0.6);
+}
+
+/* ---------- Things to do ---------- */
+
+.sights {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sights li {
+  display: flex;
+  flex-direction: column;
+  padding: 28px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 12px 30px -24px rgba(39, 32, 68, 0.7);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.sights li:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 36px -22px rgba(39, 32, 68, 0.7);
+}
+
+.sight-icon {
+  font-size: 34px;
+  line-height: 1;
+  margin-bottom: 12px;
+}
+
+.sights p {
+  flex: 1;
+}
+
+.sights a {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* ---------- Restaurants ---------- */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 16px 40px -28px rgba(39, 32, 68, 0.8);
+}
+
+.card-media {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.card-media img,
+.card-media iframe {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border: 0;
+}
+
+.card-body {
+  flex: 1;
+  padding: 24px 24px 8px;
+}
+
+.card-footer {
+  padding: 0 24px 24px;
+}
+
+.btn {
+  display: block;
+  padding: 14px;
+  border-radius: 8px;
+  background: var(--violet);
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-align: center;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background: var(--night);
+}
+
+/* ---------- Travel tips ---------- */
+
+.tips {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin: 0;
+}
+
+.tips div {
+  padding: 24px;
+  border-left: 4px solid var(--violet);
+  border-radius: 0 12px 12px 0;
+  background: #fff;
+}
+
+.tips dt {
+  margin-bottom: 6px;
+  font-weight: 700;
+  color: var(--night);
+}
+
+.tips dd {
+  margin: 0;
+}
+
+.note {
+  margin-top: 28px;
+  font-size: 14px;
+}
+
+/* ---------- Gallery ---------- */
+
+.instagram-embeds {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.instagram-embeds .instagram-media {
+  min-width: 0 !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  color: #fff;
+  background-image: linear-gradient(rgba(39, 32, 68, 0.92), rgba(39, 32, 68, 0.92)),
+    url("../images/web/prague-spires.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr 2fr;
+  gap: 48px;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 64px clamp(16px, 5vw, 64px);
+}
+
+.site-footer h3 {
+  margin: 0 0 12px;
+  font-size: 20px;
+}
+
+.site-footer p,
+.site-footer li {
+  margin: 0 0 10px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.site-footer ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-footer a {
+  color: #fff;
+}
+
+/* ---------- Tablets and phones ---------- */
+
+@media (max-width: 1000px) {
+  .sights,
+  .tips,
+  .cards,
+  .instagram-embeds {
+    grid-template-columns: repeat(2, 1fr);
   }
-  header h1 {
-    font-size: 48px;
+}
+
+@media (max-width: 700px) {
+  .split,
+  .sights,
+  .tips,
+  .cards,
+  .instagram-embeds,
+  .footer-grid {
+    grid-template-columns: 1fr;
   }
-  header h2 {
-    font-size: 20px;
+  .footer-grid {
+    gap: 28px;
   }
-  header h3 {
-    font-size: 12px;
+  .brand {
+    display: none;
+  }
+  .site-nav ul {
+    margin: 0;
+    /* Fade at the right edge shows the menu scrolls sideways */
+    mask-image: linear-gradient(90deg, #000 85%, transparent);
+    -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent);
+    padding-right: 24px;
+  }
+  .site-nav li a {
+    padding: 10px 10px;
+    font-size: 13px;
+  }
+  .hero {
+    min-height: 70vh;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
   }
 }
